@@ -6,8 +6,6 @@ This project showcases premium BMW models using a smooth accordion-style slider 
 ## 🔥 Live Demo
 👉 https://andrexa1515-hue.github.io/bmw-showroom/
 
-> *(Replace `YOUR_USERNAME` with your GitHub username)*
-
 ---
 
 ## ✨ Features
